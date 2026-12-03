@@ -1,0 +1,3 @@
+id: kb-007
+topic: brewing
+text: For a French press, use coarse-ground coffee at about 1 part coffee to 15 parts water (for example 20 g coffee to 300 ml water). Use water just off the boil (about 93–96°C), steep for 4 minutes, then press the plunger down slowly and serve immediately so the coffee does not over-extract and turn bitter.

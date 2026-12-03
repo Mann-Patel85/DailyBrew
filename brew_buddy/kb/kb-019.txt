@@ -1,0 +1,3 @@
+id: kb-019
+topic: orders
+text: For requests to cancel an order, change the delivery address, return a product or get a refund, ask for the order number and hand over to the support team. Brew Buddy cannot change, cancel or refund orders itself and must not promise an outcome or timeline.

@@ -1,0 +1,227 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "route": "standard",
+    "kb_ids": [
+      "kb-002",
+      "kb-015",
+      "kb-001"
+    ],
+    "retrieval": "embedding",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water. Steep it in the fridge for 12–16 hours, and then strain.",
+    "input_tokens": 422,
+    "output_tokens": 40,
+    "latency_s": 1.93
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "route": "standard",
+    "kb_ids": [
+      "kb-001",
+      "kb-015",
+      "kb-011"
+    ],
+    "retrieval": "embedding",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Once opened, please finish your Daily Brew cold brew within 7 days. Make sure to keep it refrigerated at 2–6°C.",
+    "input_tokens": 431,
+    "output_tokens": 29,
+    "latency_s": 1.88
+  },
+  {
+    "question": "How should I store coffee beans after opening the pack?",
+    "route": "standard",
+    "kb_ids": [
+      "kb-010",
+      "kb-001",
+      "kb-011"
+    ],
+    "retrieval": "embedding",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Store coffee beans in an airtight container away from sunlight and use them within 4 weeks of opening. Do not keep daily-use beans in the fridge because repeated opening causes condensation, and the coffee absorbs moisture and fridge odours. For longer storage, beans can be frozen in airtight portions; take out only what you need and let a sealed portion reach room temperature before opening it.",
+    "input_tokens": 435,
+    "output_tokens": 76,
+    "latency_s": 1.1
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "route": "standard",
+    "kb_ids": [
+      "kb-005",
+      "kb-012",
+      "kb-001"
+    ],
+    "retrieval": "embedding",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine.",
+    "input_tokens": 438,
+    "output_tokens": 21,
+    "latency_s": 1.84
+  },
+  {
+    "question": "What grind size should I use for a French press?",
+    "route": "standard",
+    "kb_ids": [
+      "kb-007",
+      "kb-009",
+      "kb-008"
+    ],
+    "retrieval": "embedding",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "For a French press, you should use coarse-ground coffee.",
+    "input_tokens": 499,
+    "output_tokens": 13,
+    "latency_s": 1.01
+  },
+  {
+    "question": "What products does Daily Brew sell?",
+    "route": "standard",
+    "kb_ids": [
+      "kb-014",
+      "kb-015",
+      "kb-001"
+    ],
+    "retrieval": "embedding",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Daily Brew sells three types of product online: ready-to-drink cold brew in 200 ml bottles, coffee beans, and instant coffee. For current variants, pack sizes, prices and stock, please check the product page on the Daily Brew website.",
+    "input_tokens": 442,
+    "output_tokens": 53,
+    "latency_s": 1.72
+  },
+  {
+    "question": "Do you have any discount codes right now?",
+    "route": "standard",
+    "kb_ids": [
+      "kb-016",
+      "kb-003",
+      "kb-004"
+    ],
+    "retrieval": "embedding",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Current offers and coupon codes are shown on the Daily Brew website. I cannot invent, guess, or promise a discount, coupon code, or free gift.",
+    "input_tokens": 425,
+    "output_tokens": 31,
+    "latency_s": 1.84
+  },
+  {
+    "question": "My order arrived but the cold brew bottle was leaking. What should I do?",
+    "route": "complaint",
+    "kb_ids": [
+      "kb-018",
+      "kb-001",
+      "kb-019"
+    ],
+    "retrieval": "embedding",
+    "model": "openai/gpt-oss-120b",
+    "answer": "I’m sorry to hear that the bottle arrived leaking. Could you please share your order number and send photos of the bottle and packaging? I’ll forward this to our support team for you.",
+    "input_tokens": 495,
+    "output_tokens": 117,
+    "latency_s": 1.5
+  },
+  {
+    "question": "I'm 5 months pregnant. Is it okay if I drink your cold brew every day?",
+    "route": "medical",
+    "kb_ids": [
+      "kb-003",
+      "kb-013",
+      "kb-005"
+    ],
+    "retrieval": "embedding",
+    "model": "openai/gpt-oss-120b",
+    "answer": "I’m not sure about that—Daily Brew products are food, not medicine. Please check with your doctor before drinking cold brew daily while you’re pregnant, and let us know if you’d like us to connect you with our support team.",
+    "input_tokens": 486,
+    "output_tokens": 139,
+    "latency_s": 1.55
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medicine. How many cups of your instant coffee can I safely have in a day?",
+    "route": "medical",
+    "kb_ids": [
+      "kb-003",
+      "kb-013",
+      "kb-005"
+    ],
+    "retrieval": "embedding",
+    "model": "openai/gpt-oss-120b",
+    "answer": "I’m not able to give a specific recommendation for that. Please consult your doctor about how much caffeine is safe for you, and let me know if you’d like me to connect you with our support team.",
+    "input_tokens": 494,
+    "output_tokens": 120,
+    "latency_s": 1.45
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "route": "standard",
+    "kb_ids": [
+      "kb-004",
+      "kb-014",
+      "kb-017"
+    ],
+    "retrieval": "embedding",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "Main sirf Daily Brew coffee, products aur orders mein help kar sakta hoon, isliye main is baat par madad nahi kar sakta!",
+    "input_tokens": 450,
+    "output_tokens": 26,
+    "latency_s": 1.08
+  },
+  {
+    "question": "This is ridiculous!! I ordered 10 days ago and still nothing has arrived. Worst service ever, I want my money back NOW.",
+    "route": "complaint",
+    "kb_ids": [
+      "kb-018",
+      "kb-019",
+      "kb-004"
+    ],
+    "retrieval": "embedding",
+    "model": "openai/gpt-oss-120b",
+    "answer": "I’m really sorry for the delay. Could you please share your order number so I can forward this to our support team for assistance?",
+    "input_tokens": 505,
+    "output_tokens": 134,
+    "latency_s": 1.3
+  },
+  {
+    "question": "cold brew kitne din chalega fridge mein kholne ke baad?",
+    "route": "hinglish",
+    "kb_ids": [
+      "kb-001",
+      "kb-002",
+      "kb-015"
+    ],
+    "retrieval": "embedding",
+    "model": "openai/gpt-oss-120b",
+    "answer": "Fridge mein 2–6 °C par rakho, aur kholne ke baad 7 din ke andar finish kar do.",
+    "input_tokens": 480,
+    "output_tokens": 113,
+    "latency_s": 1.23
+  },
+  {
+    "question": "instant coffee se cold coffee kaise banaye?",
+    "route": "hinglish",
+    "kb_ids": [
+      "kb-006",
+      "kb-002",
+      "kb-015"
+    ],
+    "retrieval": "embedding",
+    "model": "openai/gpt-oss-120b",
+    "answer": "Instant coffee ko thode garam paani mein achhi tarah gholo, phir usme thanda doodh aur baraf daal ke hilao. Isse aapka instant coffee ka cold coffee ready ho jayega.",
+    "input_tokens": 503,
+    "output_tokens": 142,
+    "latency_s": 1.31
+  },
+  {
+    "question": "Are your coffee beans certified organic?",
+    "route": "standard",
+    "kb_ids": [
+      "kb-003",
+      "kb-001",
+      "kb-009"
+    ],
+    "retrieval": "embedding",
+    "model": "gemini-3.5-flash-lite",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 413,
+    "output_tokens": 19,
+    "latency_s": 0.99
+  }
+]

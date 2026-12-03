@@ -1,0 +1,3 @@
+id: kb-008
+topic: brewing
+text: For pour-over or drip coffee, use a medium to medium-fine grind at about 1 part coffee to 15–17 parts water, with water at about 90–96°C. Total brew time should be roughly 3–4 minutes. If the coffee tastes sour, grind finer; if it tastes bitter, grind coarser.

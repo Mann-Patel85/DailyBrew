@@ -1,0 +1,3 @@
+id: kb-013
+topic: caffeine
+text: The US FDA cites up to 400 mg of caffeine a day as an amount not generally associated with negative effects in healthy adults; sensitivity varies from person to person. This is general information only. For pregnancy, breastfeeding, children, heart conditions or medication questions, do not give a limit; advise the customer to consult their doctor (see kb-003).

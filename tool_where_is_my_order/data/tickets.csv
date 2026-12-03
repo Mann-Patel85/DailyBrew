@@ -1,0 +1,21 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9059640165,2026-11-12T19:08:00,email,"received wrong item, I ordered beans but got instant coffee",closed
+T504,8949299556,2026-11-20T21:03:00,whatsapp,one cold brew bottle was leaking when it arrived,closed
+T505,6657875985,2026-11-26T19:42:00,whatsapp,why was my order cancelled? I was charged,closed
+T506,7143866322,2026-11-27T08:43:00,whatsapp,what is the status of my refund for DB10719?,open
+T507,8646799702,2026-11-28T20:13:00,whatsapp,where is my order? its been more than a week,open
+T508,7292712966,2026-12-01T18:35:00,email,mera order kab aayega? bahut din ho gaye,open
+T509,9968164535,2026-12-01T19:42:00,whatsapp,"return picked up a week back, refund kab milega?",open
+T510,7966958321,2026-12-02T10:24:00,whatsapp,"This is ridiculous, ordered ages ago and nothing has arrived!!",open
+T511,9637239504,2026-12-02T13:12:00,whatsapp,when will my cold brew arrive?,open
+T512,6924287572,2026-12-02T17:16:00,email,order DB11103 delivered but one item is missing,closed
+T513,7292712966,2026-12-02T18:51:00,whatsapp,any update on my order??,open
+T514,8680443699,2026-12-02T21:22:00,email,Still haven't received my order DB11001. What is going on?,open
+T515,9920698042,2026-12-02T22:19:00,whatsapp,tracking link is not updating for DB11193,open
+T516,7689702838,2026-12-02T22:55:00,whatsapp,"please cancel my order DB11207, ordered by mistake",open
+T517,7674994657,2026-12-03T08:33:00,whatsapp,when will my order ship?,open
+T518,9212021697,2026-12-03T09:26:00,email,is my order coming today?,open
+T519,9618472304,2026-12-03T09:40:00,email,"order abhi tak nahi aaya, please check",open
+T520,9618472304,2026-12-03T10:50:00,whatsapp,koi update? still waiting,open

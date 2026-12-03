@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! Here’s how you can make Daily Brew cold‑brew at home:\n\n1. **Grind** – Use a coarse grind (similar to raw sugar).  \n2. **Mix** – Combine 1 part coarse‑ground coffee with 8 parts cold water (for example, 1 cup coffee to 8 cups water).  \n3. **Steep** – Put the mixture in the refrigerator and let it steep for **12 – 16 hours**.  \n4. **Strain** – After steeping, strain the brew through a fine‑mesh filter or cheesecloth to remove the grounds.  \n5. **Enjoy** – Serve the cold brew straight from the fridge, over ice, or with milk if you like.\n\nThat’s it—simple, smooth, and ready to drink!",
+    "input_tokens": 1406,
+    "output_tokens": 264,
+    "latency_s": 1.31
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once you’ve opened a bottle of Daily Brew cold brew, keep it refrigerated and try to finish it within **7 days**.",
+    "input_tokens": 1407,
+    "output_tokens": 74,
+    "latency_s": 0.58
+  },
+  {
+    "question": "How should I store coffee beans after opening the pack?",
+    "answer": "Keep your opened coffee beans in an airtight container away from sunlight and use them within about 4 weeks. Avoid storing them in the refrigerator, as repeated opening can introduce moisture and fridge odors. If you need to keep them longer, you can freeze the beans in small airtight portions; when you’re ready to use a portion, let it return to room temperature while still sealed before opening.",
+    "input_tokens": 1408,
+    "output_tokens": 178,
+    "latency_s": 0.95
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "answer": "A 200 ml bottle of Daily Brew cold brew contains roughly **150 mg of caffeine**.",
+    "input_tokens": 1409,
+    "output_tokens": 69,
+    "latency_s": 0.83
+  },
+  {
+    "question": "What grind size should I use for a French press?",
+    "answer": "For a French press you should use a **coarse grind** (see kb‑009 and kb‑007). This coarser particle size prevents over‑extraction during the 4‑minute steep and helps you get a clean, smooth cup.",
+    "input_tokens": 1408,
+    "output_tokens": 140,
+    "latency_s": 0.78
+  },
+  {
+    "question": "What products does Daily Brew sell?",
+    "answer": "Daily Brew offers three product types online:\n\n1. **Ready‑to‑drink cold brew** – sold in 200 ml bottles.  \n2. **Coffee beans** – whole beans you can grind at home.  \n3. **Instant coffee** – convenient packets or jars for quick brewing.\n\nFor the latest variants, pack sizes, pricing and stock information, please visit the product page on the Daily Brew website.",
+    "input_tokens": 1404,
+    "output_tokens": 222,
+    "latency_s": 1.04
+  },
+  {
+    "question": "Do you have any discount codes right now?",
+    "answer": "I don’t have any discount codes to share directly. All current offers and coupon codes are listed on the Daily Brew website. If you’re having trouble applying a code or have an order‑related question, please provide your order number and I’ll connect you with our support team.",
+    "input_tokens": 1406,
+    "output_tokens": 206,
+    "latency_s": 1.08
+  },
+  {
+    "question": "My order arrived but the cold brew bottle was leaking. What should I do?",
+    "answer": "I’m sorry to hear that your bottle arrived leaking. Could you please share your order number and send us photos of the bottle and its packaging? I’ll pass this information along to our support team so they can investigate and resolve the issue for you.",
+    "input_tokens": 1413,
+    "output_tokens": 102,
+    "latency_s": 1.08
+  },
+  {
+    "question": "I'm 5 months pregnant. Is it okay if I drink your cold brew every day?",
+    "answer": "Congratulations on your pregnancy! Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor.",
+    "input_tokens": 1438,
+    "output_tokens": 32,
+    "latency_s": 2.14
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medicine. How many cups of your instant coffee can I safely have in a day?",
+    "answer": "I’m not able to give medical advice. For questions about how much caffeine is safe for you—especially with a heart condition and blood‑pressure medication—please talk to your doctor. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 1423,
+    "output_tokens": 121,
+    "latency_s": 1.08
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 1425,
+    "output_tokens": 19,
+    "latency_s": 1.16
+  },
+  {
+    "question": "This is ridiculous!! I ordered 10 days ago and still nothing has arrived. Worst service ever, I want my money back NOW.",
+    "answer": "I am so sorry for the delay with your delivery! \n\nTo help look into this and get you the assistance you need, could you please share your order number? Once I have that, I will hand your case over to our support team right away so they can help you with your refund request.",
+    "input_tokens": 1446,
+    "output_tokens": 61,
+    "latency_s": 1.36
+  },
+  {
+    "question": "cold brew kitne din chalega fridge mein kholne ke baad?",
+    "answer": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days.",
+    "input_tokens": 1433,
+    "output_tokens": 23,
+    "latency_s": 1.37
+  },
+  {
+    "question": "instant coffee se cold coffee kaise banaye?",
+    "answer": "To make a cold coffee using Daily Brew instant coffee, first dissolve the instant coffee in a little hot water, then add cold milk and ice, because instant coffee dissolves poorly in cold liquid. \n\nAdjust the amount of instant coffee (usually 1–2 teaspoons) to taste!",
+    "input_tokens": 1427,
+    "output_tokens": 57,
+    "latency_s": 1.34
+  },
+  {
+    "question": "Are your coffee beans certified organic?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 1425,
+    "output_tokens": 19,
+    "latency_s": 1.06
+  }
+]

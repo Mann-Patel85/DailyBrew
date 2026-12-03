@@ -1,0 +1,3 @@
+id: kb-010
+topic: storage
+text: Do not keep coffee beans or ground coffee you use daily in the fridge; repeated opening causes condensation, and coffee absorbs moisture and fridge odours. For longer storage, beans can be frozen in airtight portions; take out only what you need and let a sealed portion reach room temperature before opening it.

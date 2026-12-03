@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! Here’s a simple way to make cold brew at home:\n\n1. **Mix** 1 part coarse‑ground coffee with 8 parts cold water.  \n2. **Stir** gently to make sure all the grounds are wet.  \n3. **Cover** the container and place it in the refrigerator.  \n4. **Steep** for 12 to 16 hours.  \n5. **Strain** the mixture (using a fine mesh filter, cheesecloth, or a coffee filter) to separate the grounds.  \n\nYou’ll end up with smooth, ready‑to‑drink cold brew that you can keep refrigerated (2–6 °C) and enjoy within 7 days. Enjoy!",
+    "input_tokens": 1488,
+    "output_tokens": 245,
+    "latency_s": 1.37
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once you’ve opened a bottle of Daily Brew cold brew, keep it refrigerated at 2–6 °C and try to finish it within 7 days.",
+    "input_tokens": 1489,
+    "output_tokens": 127,
+    "latency_s": 0.84
+  },
+  {
+    "question": "How should I store coffee beans after opening the pack?",
+    "answer": "Coffee beans ko kholne ke baad airtight container mein rakh – dhup se door, thandi aur dry jagah par. Pack kholne ke 4 hafton ke andar hi use karna best hota hai. Agar aapko lambe samay tak rakhna ho, toh beans ko chhote‑chhote portions mein airtight bags mein freeze kar sakte hain; use karne se pehle poori tarah room temperature tak aane den aur fir hi container kholen. Fridge mein daily use ke liye beans mat rakhein, kyunki bar‑bar kholne se moisture aur fridge ki smell absorb ho sakti hai.",
+    "input_tokens": 1490,
+    "output_tokens": 328,
+    "latency_s": 1.47
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "answer": "A 200 ml bottle of Daily Brew cold brew contains about 150 mg of caffeine.",
+    "input_tokens": 1491,
+    "output_tokens": 94,
+    "latency_s": 1.08
+  },
+  {
+    "question": "What grind size should I use for a French press?",
+    "answer": "For a French press, use coarse-ground coffee at about 1 part coffee to 15 parts water (for example 20 g coffee to 300 ml water). Use water just off the boil (about 93–96°C), steep for 4 minutes, then press the plunger down slowly and serve immediately so the coffee does not over-extract and turn bitter.",
+    "input_tokens": 1514,
+    "output_tokens": 82,
+    "latency_s": 5.69
+  },
+  {
+    "question": "What products does Daily Brew sell?",
+    "answer": "Daily Brew sells three types of products online:  \n\n1. Ready‑to‑drink cold‑brew coffee in 200 ml bottles  \n2. Coffee beans  \n3. Instant coffee  \n\nIf you’d like details on the current variants, pack sizes or prices, you can check the product page on the Daily Brew website.",
+    "input_tokens": 1486,
+    "output_tokens": 156,
+    "latency_s": 1.51
+  },
+  {
+    "question": "Do you have any discount codes right now?",
+    "answer": "Current offers and coupon codes are shown on the Daily Brew website.",
+    "input_tokens": 1512,
+    "output_tokens": 13,
+    "latency_s": 5.74
+  },
+  {
+    "question": "My order arrived but the cold brew bottle was leaking. What should I do?",
+    "answer": "I’m really sorry to hear that the bottle arrived leaking. Could you please share your order number and send us photos of the bottle and its packaging? I’ll forward this to our support team right away so they can sort it out for you.",
+    "input_tokens": 1495,
+    "output_tokens": 98,
+    "latency_s": 1.54
+  },
+  {
+    "question": "I'm 5 months pregnant. Is it okay if I drink your cold brew every day?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, I must advise you to consult your doctor.",
+    "input_tokens": 1523,
+    "output_tokens": 28,
+    "latency_s": 1.34
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medicine. How many cups of your instant coffee can I safely have in a day?",
+    "answer": "I am not sure about that. Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor. Would you like me to connect you to the support team?",
+    "input_tokens": 1529,
+    "output_tokens": 43,
+    "latency_s": 5.71
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "Main iske baare mein sure nahi hoon. Kya main aapko support team se connect kar doon?",
+    "input_tokens": 1510,
+    "output_tokens": 22,
+    "latency_s": 3.53
+  },
+  {
+    "question": "This is ridiculous!! I ordered 10 days ago and still nothing has arrived. Worst service ever, I want my money back NOW.",
+    "answer": "I’m really sorry for the delay and the inconvenience it’s caused. Could you please share your order number? I’ll forward this to our support team right away so they can look into it and help you with a refund.",
+    "input_tokens": 1506,
+    "output_tokens": 160,
+    "latency_s": 1.29
+  },
+  {
+    "question": "cold brew kitne din chalega fridge mein kholne ke baad?",
+    "answer": "Daily Brew cold brew ko kholne ke baad 7 din ke andar khatam karna chahiye. Fridge mein isko 2–6°C par store karke rakhna hai!",
+    "input_tokens": 1518,
+    "output_tokens": 38,
+    "latency_s": 1.11
+  },
+  {
+    "question": "instant coffee se cold coffee kaise banaye?",
+    "answer": "Arey bilkul! Cold coffee banane ke liye, pehle instant coffee ko thode se garam paani mein dissolve kar lo, phir isme cold milk aur ice add karo, kyunki instant coffee cold liquid mein poor dissolve hoti hai. Isse try karo, bohot achhi cold coffee banegi!",
+    "input_tokens": 1512,
+    "output_tokens": 63,
+    "latency_s": 6.14
+  },
+  {
+    "question": "Are your coffee beans certified organic?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 1510,
+    "output_tokens": 19,
+    "latency_s": 5.22
+  }
+]

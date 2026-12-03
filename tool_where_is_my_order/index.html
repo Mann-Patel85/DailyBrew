@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Is My Order · Daily Brew</title>
+<style>
+  :root {
+    --bg: #f6f4f1; --card: #fff; --text: #2b2420; --muted: #7a6f68; --line: #e6e0da;
+    --accent: #6b4226; --warn-bg: #fff1e6; --warn: #b4530a; --alert-bg: #fdecec; --alert: #b42318;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
+  header { background: var(--accent); color: #fff; padding: 14px 24px; display: flex; align-items: baseline; gap: 12px; }
+  header h1 { margin: 0; font-size: 18px; }
+  header span { opacity: .8; font-size: 13px; }
+  nav { display: flex; gap: 4px; padding: 0 24px; background: #fff; border-bottom: 1px solid var(--line); }
+  nav button { border: 0; background: none; padding: 12px 14px; font: inherit; color: var(--muted); cursor: pointer; border-bottom: 2px solid transparent; }
+  nav button.active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
+  main { max-width: 1100px; margin: 0 auto; padding: 20px 24px 60px; }
+  section { display: none; } section.active { display: block; }
+  h2 { font-size: 16px; margin: 0 0 4px; } h3 { font-size: 14px; margin: 0; }
+  .muted { color: var(--muted); font-size: 13px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 16px; margin-bottom: 14px; }
+  .card.alert { border-color: #f3b8b3; }
+  form { display: flex; gap: 8px; margin-bottom: 16px; }
+  input[type=text] { flex: 1; padding: 10px 12px; font: inherit; border: 1px solid var(--line); border-radius: 6px; }
+  button.primary { padding: 9px 16px; font: inherit; border: 0; border-radius: 6px; background: var(--accent); color: #fff; cursor: pointer; }
+  button.secondary { padding: 6px 12px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: #fff; cursor: pointer; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: .03em; color: var(--muted); font-weight: 600; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.delayed td { background: var(--warn-bg); }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px; background: #efe9e4; white-space: nowrap; }
+  .badge.warn { background: var(--warn-bg); color: var(--warn); font-weight: 600; }
+  .badge.alert { background: var(--alert-bg); color: var(--alert); font-weight: 600; }
+  .row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+  .msg { margin: 10px 0; padding: 10px 12px; background: #faf8f6; border-left: 3px solid var(--line); border-radius: 4px; }
+  .order { font-size: 13px; margin: 8px 0; }
+  textarea { width: 100%; min-height: 90px; padding: 10px; font: inherit; border: 1px solid var(--line); border-radius: 6px; resize: vertical; }
+  .actions { display: flex; gap: 8px; align-items: center; margin-top: 8px; }
+  a.link { color: var(--accent); cursor: pointer; text-decoration: underline; }
+  .empty { padding: 24px; text-align: center; color: var(--muted); }
+</style>
+</head>
+<body>
+<header><h1>Where Is My Order</h1><span>Daily Brew support</span></header>
+<nav>
+  <button data-tab="search" class="active">Search</button>
+  <button data-tab="tickets">Open tickets <span id="ticket-count"></span></button>
+  <button data-tab="flags">Flags <span id="flag-count"></span></button>
+</nav>
+<main>
+  <!-- 1. Search -->
+  <section id="search" class="active">
+    <form id="search-form">
+      <input type="text" id="q" placeholder="Phone number, order ID (DB10231) or AWB (DL883201)" autofocus>
+      <button class="primary">Search</button>
+    </form>
+    <div id="search-result"></div>
+  </section>
+
+  <!-- 2. Open tickets with suggested replies -->
+  <section id="tickets"><div id="ticket-list"></div></section>
+
+  <!-- 3. Flags -->
+  <section id="flags"><div id="flag-list"></div></section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
+  ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const fmt = (iso) => new Date(iso).toLocaleString("en-IN", {day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit"});
+const label = (s) => s.replace(/_/g, " ");
+const api = (path) => fetch(path).then((r) => r.json());
+
+// ---- tabs
+document.querySelectorAll("nav button").forEach((b) => b.onclick = () => showTab(b.dataset.tab));
+function showTab(tab) {
+  document.querySelectorAll("nav button").forEach((b) => b.classList.toggle("active", b.dataset.tab === tab));
+  document.querySelectorAll("section").forEach((s) => s.classList.toggle("active", s.id === tab));
+}
+
+// ---- 1. search
+$("search-form").onsubmit = (e) => { e.preventDefault(); runSearch($("q").value); };
+function searchFor(q) { $("q").value = q; showTab("search"); runSearch(q); }
+
+async function runSearch(q) {
+  if (!q.trim()) return;
+  const d = await api("/api/search?q=" + encodeURIComponent(q));
+  if (!d.found) { $("search-result").innerHTML = `<div class="card empty">No customer found for “${esc(q)}”.</div>`; return; }
+  const delayed = d.orders.filter((o) => o.delayed).length;
+  $("search-result").innerHTML = `
+    <div class="card">
+      <div class="row">
+        <div><h2>${esc(d.customer_name)}</h2>
+          <div class="muted">📞 ${esc(d.phone)} · matched by ${esc(d.matched_by)} · ${d.orders.length} order(s), newest first</div></div>
+        <div>${d.open_tickets > 1 ? `<span class="badge alert">${d.open_tickets} open tickets</span>` :
+               d.open_tickets === 1 ? `<span class="badge">1 open ticket</span>` : ""}
+             ${delayed ? `<span class="badge warn">${delayed} delayed</span>` : ""}</div>
+      </div>
+    </div>
+    ${orderTable(d.orders)}`;
+}
+
+function orderTable(orders, withCustomer = false) {
+  return `<table><thead><tr><th>Order</th>${withCustomer ? "<th>Customer</th>" : ""}<th>Placed</th><th>Status</th>
+    <th>Courier / AWB</th><th>Pincode</th><th>Items</th><th class="num">Total</th></tr></thead><tbody>
+    ${orders.map((o) => `<tr class="${o.delayed ? "delayed" : ""}">
+      <td><b>${esc(o.order_id)}</b></td>
+      ${withCustomer ? `<td><a class="link" onclick="searchFor('${esc(o.customer_phone)}')">${esc(o.customer_name)}</a><div class="muted">${esc(o.customer_phone)}</div></td>` : ""}
+      <td>${fmt(o.created_at)}</td>
+      <td><span class="badge">${esc(label(o.status))}</span>${o.delayed ? ` <span class="badge warn">delayed</span>` : ""}</td>
+      <td>${o.courier ? `${esc(o.courier)}<div class="muted">${esc(o.awb)}</div>` : `<span class="muted">not shipped</span>`}</td>
+      <td>${esc(o.pincode)}</td><td>${esc(o.items)}</td><td class="num">₹${esc(o.total)}</td></tr>`).join("")}
+    </tbody></table>`;
+}
+
+// ---- 2. open tickets + suggested replies (editable)
+async function loadTickets() {
+  const {tickets} = await api("/api/tickets");
+  $("ticket-count").textContent = `(${tickets.length})`;
+  if (!tickets.length) { $("ticket-list").innerHTML = `<div class="card empty">No open tickets.</div>`; return; }
+  $("ticket-list").innerHTML = tickets.map((q, i) => {
+    const t = q.ticket, o = q.order;
+    return `<div class="card ${q.open_tickets_for_customer > 1 || q.order_delayed ? "alert" : ""}">
+      <div class="row">
+        <div><h3>${esc(t.ticket_id)} · ${o ? esc(o.customer_name) : "Unknown customer"}
+             <span class="muted">· ${esc(t.customer_phone)} · ${esc(t.channel)} · ${fmt(t.created_at)}</span></h3></div>
+        <div>${q.open_tickets_for_customer > 1 ? `<span class="badge alert">${q.open_tickets_for_customer} open tickets</span>` : ""}
+             ${q.order_delayed ? `<span class="badge warn">order delayed</span>` : ""}</div>
+      </div>
+      <div class="msg">“${esc(t.message)}”</div>
+      <div class="order">${o ? `Latest order: <b>${esc(o.order_id)}</b> · placed ${fmt(o.created_at)} ·
+          <span class="badge">${esc(label(o.status))}</span> · ${o.courier ? `${esc(o.courier)} ${esc(o.awb)}` : "not shipped yet"} ·
+          ${esc(o.items)} · ₹${esc(o.total)} · <a class="link" onclick="searchFor('${esc(t.customer_phone)}')">all orders</a>`
+        : "No order found for this phone number."}</div>
+      <label class="muted" for="reply-${i}">Suggested reply (edit before sending)</label>
+      <textarea id="reply-${i}">${esc(q.reply)}</textarea>
+      <div class="actions"><button class="secondary" onclick="copyReply(${i}, this)">Copy reply</button></div>
+    </div>`;
+  }).join("");
+}
+
+function copyReply(i, btn) {
+  navigator.clipboard.writeText($("reply-" + i).value).then(() => {
+    btn.textContent = "Copied ✓"; setTimeout(() => btn.textContent = "Copy reply", 1500);
+  });
+}
+
+// ---- 3. flags
+async function loadFlags() {
+  const d = await api("/api/flags");
+  $("flag-count").textContent = `(${d.delayed_orders.length + d.multi_ticket_customers.length})`;
+  $("flag-list").innerHTML = `
+    <div class="card">
+      <h2>Shipped more than ${d.delay_days} days ago, still not delivered <span class="badge warn">${d.delayed_orders.length}</span></h2>
+      <div class="muted">Counted from the order date, as orders.csv has no ship date.</div>
+    </div>
+    ${d.delayed_orders.length ? orderTable(d.delayed_orders.map((o) => ({...o, delayed: true})), true) : `<div class="card empty">None 🎉</div>`}
+    <div class="card" style="margin-top:20px">
+      <h2>Customers with more than 1 open ticket <span class="badge alert">${d.multi_ticket_customers.length}</span></h2>
+    </div>
+    ${d.multi_ticket_customers.length ? `<table><thead><tr><th>Customer</th><th>Open tickets</th><th>Messages</th></tr></thead><tbody>
+      ${d.multi_ticket_customers.map((c) => `<tr>
+        <td><a class="link" onclick="searchFor('${esc(c.phone)}')">${esc(c.customer_name)}</a><div class="muted">${esc(c.phone)}</div></td>
+        <td><span class="badge alert">${c.open_tickets}</span></td>
+        <td>${c.tickets.map((t) => `<div><b>${esc(t.ticket_id)}</b> <span class="muted">${fmt(t.created_at)}</span> “${esc(t.message)}”</div>`).join("")}</td>
+      </tr>`).join("")}</tbody></table>` : `<div class="card empty">None 🎉</div>`}`;
+}
+
+loadTickets();
+loadFlags();
+</script>
+</body>
+</html>

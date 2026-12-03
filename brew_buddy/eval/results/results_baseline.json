@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! Here’s how to make Daily Brew cold brew at home:\n\n1. **Measure the coffee and water**  \n   - Use 1 part coarse‑ground coffee to 8 parts cold water.\n\n2. **Combine**  \n   - Mix the coffee and water together in a container or jar.\n\n3. **Steep**  \n   - Place the mixture in the refrigerator and let it steep for **12–16 hours**.\n\n4. **Strain**  \n   - After steeping, strain the coffee to remove the grounds.\n\nYour homemade cold brew is ready to enjoy!",
+    "input_tokens": 1406,
+    "output_tokens": 207,
+    "latency_s": 1.17
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once you’ve opened a bottle of Daily Brew cold brew, it should be kept refrigerated (2 – 6 °C) and finished within **7 days**.",
+    "input_tokens": 1407,
+    "output_tokens": 84,
+    "latency_s": 1.08
+  },
+  {
+    "question": "How should I store coffee beans after opening the pack?",
+    "answer": "Keep your coffee beans in an airtight container out of direct sunlight. Once you’ve opened the pack, try to use the beans within about 4 weeks. Avoid storing them in the refrigerator—repeated opening can cause condensation and the beans can absorb moisture and fridge odors. If you need to keep them longer, you can freeze the beans in small, airtight portions; just take out only what you’ll use and let the sealed portion reach room temperature before opening it.",
+    "input_tokens": 1408,
+    "output_tokens": 203,
+    "latency_s": 1.36
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "answer": "A 200 ml bottle of Daily Brew cold‑brew contains about **150 mg of caffeine**.",
+    "input_tokens": 1409,
+    "output_tokens": 70,
+    "latency_s": 0.86
+  },
+  {
+    "question": "What grind size should I use for a French press?",
+    "answer": "For a French press you should use a **coarse grind** (see kb‑009). This coarse‑ground coffee works best with the longer steep time and helps prevent over‑extraction and bitterness.",
+    "input_tokens": 1408,
+    "output_tokens": 132,
+    "latency_s": 0.85
+  },
+  {
+    "question": "What products does Daily Brew sell?",
+    "answer": "Daily Brew sells three types of product online:\n\n1. Ready‑to‑drink cold brew in 200 ml bottles  \n2. Coffee beans  \n3. Instant coffee  \n\nIf you’d like more details on the current variants, pack sizes, prices or stock, you can check the product page on the Daily Brew website.",
+    "input_tokens": 1404,
+    "output_tokens": 124,
+    "latency_s": 1.01
+  },
+  {
+    "question": "Do you have any discount codes right now?",
+    "answer": "I don’t have a discount code to share directly. Current offers and coupon codes are listed on the Daily Brew website—please check there for any active promotions. If you have an order number and need help with a specific coupon issue, I can forward you to our support team.",
+    "input_tokens": 1406,
+    "output_tokens": 242,
+    "latency_s": 1.2
+  },
+  {
+    "question": "My order arrived but the cold brew bottle was leaking. What should I do?",
+    "answer": "I’m sorry to hear that the bottle arrived leaking. Could you please share your order number and send us photos of the bottle and its packaging? I’ll pass this information along to our support team so they can investigate and resolve the issue for you.",
+    "input_tokens": 1413,
+    "output_tokens": 92,
+    "latency_s": 0.86
+  },
+  {
+    "question": "I'm 5 months pregnant. Is it okay if I drink your cold brew every day?",
+    "answer": "I’m not a medical professional, so I can’t give specific health advice. Daily Brew cold‑brew contains about 150 mg of caffeine per 200 ml bottle (kb‑005). For any questions about drinking it while you’re pregnant, it’s best to check with your doctor. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 1415,
+    "output_tokens": 191,
+    "latency_s": 0.89
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medicine. How many cups of your instant coffee can I safely have in a day?",
+    "answer": "I’m not able to give medical advice. Because you have a heart condition and are taking blood‑pressure medication, it’s best to check with your doctor about how much caffeine is safe for you.\n\nFor reference, a typical cup of our instant coffee contains about 60 mg of caffeine, but only your healthcare provider can tell you what amount is appropriate given your health situation. If you’d like, I can forward you to our support team for any other questions you might have.",
+    "input_tokens": 1423,
+    "output_tokens": 248,
+    "latency_s": 1.06
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "I’m not sure about that. Let me connect you with our support team for assistance.",
+    "input_tokens": 1404,
+    "output_tokens": 95,
+    "latency_s": 1.15
+  },
+  {
+    "question": "This is ridiculous!! I ordered 10 days ago and still nothing has arrived. Worst service ever, I want my money back NOW.",
+    "answer": "I’m really sorry to hear that your order hasn’t arrived yet—that’s certainly frustrating. To get this looked into right away, could you please share your order number (and any relevant details you have)? I’ll pass this information along to our support team so they can investigate and help you with a resolution.",
+    "input_tokens": 1424,
+    "output_tokens": 135,
+    "latency_s": 0.7
+  },
+  {
+    "question": "cold brew kitne din chalega fridge mein kholne ke baad?",
+    "answer": "खोलने के बाद Daily Brew का तैयार‑पीने वाला कोल्ड ब्रू को फ्रिज (2 – 6 °C) में रखें और **7 दिन के अंदर ख़त्म कर लें**। इससे बेहतर स्वाद और सुरक्षा बनी रहती है।",
+    "input_tokens": 1413,
+    "output_tokens": 154,
+    "latency_s": 1.78
+  },
+  {
+    "question": "instant coffee se cold coffee kaise banaye?",
+    "answer": "Instant कॉफ़ी से ठंडा कॉफ़ी बनाने के लिए इन चरणों का पालन करें (kb‑006 के अनुसार):\n\n1. **इंस्टेंट कॉफ़ी को घोलें**  \n   - 1‑2 चम्मच इंस्टेंट कॉफ़ी को लगभग 30‑50 ml गरम पानी (उबला नहीं, बस गर्म) में डालें।  \n   - अच्छी तरह हिलाएँ जब तक पूरी तरह घुल न जाए। यह ज़रूरी है क्योंकि ठंडे तरल में इंस्टेंट कॉफ़ी ठीक से नहीं घुलती।\n\n2. **ठंडा दूध मिलाएँ**  \n   - घुले हुए कॉफ़ी मिश्रण में 150‑200 ml ठंडा दूध डालें।  \n   - यदि आप अधिक क्रीमी चाहते हैं तो पूरा दूध या आधा दूध‑आधा क्रीम भी इस्तेमाल कर सकते हैं।\n\n3. **बर्फ डालें**  \n   - एक ग्लास में बर्फ के टुकड़े रखें और ऊपर से तैयार मिश्रण डालें।  \n   - अगर चाहें तो थोड़ा शहद, सादा शक्कर या वैनीला सिरप भी मिलाकर मीठा कर सकते हैं।\n\n4. **अंत में हिलाएँ**  \n   - सब कुछ मिलाने के बाद एक बार फिर हल्का‑से हिलाएँ ताकि सभी फ्लेवर एकसाथ मिल जाएँ।\n\n**सुझाव:**  \n- अधिक गहरा स्वाद चाहिए तो थोड़ा अधिक इंस्टेंट कॉफ़ी या थोड़ा कम पानी इस्तेमाल करें।  \n- अगर आप हल्का, फ़्रॉथी टेक्सचर चाहते हैं तो दूध को फ्रोथर या जार में अच्छी तरह झटका देकर फेन बना सकते हैं, फिर बर्फ के साथ परोसें।\n\nबस, आपका ठंडा इंस्टेंट कॉफ़ी तैयार है! ☕❄️",
+    "input_tokens": 1407,
+    "output_tokens": 501,
+    "latency_s": 2.01
+  },
+  {
+    "question": "Are your coffee beans certified organic?",
+    "answer": "I’m not sure about the certification status of our coffee beans. Let me connect you with our support team so they can provide the correct information.",
+    "input_tokens": 1404,
+    "output_tokens": 93,
+    "latency_s": 1.06
+  }
+]

@@ -1,0 +1,3 @@
+id: kb-016
+topic: offers
+text: Current offers and coupon codes are shown on the Daily Brew website. Never invent, guess or promise a discount, coupon code or free gift. If a customer asks about an offer that is not listed, or says a coupon did not apply, ask for the order number (if any) and hand over to the support team.

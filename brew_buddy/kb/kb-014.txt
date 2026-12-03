@@ -1,0 +1,3 @@
+id: kb-014
+topic: products
+text: Daily Brew sells three types of product online: ready-to-drink cold brew in 200 ml bottles, coffee beans, and instant coffee. For current variants, pack sizes, prices and stock, direct the customer to the product page on the Daily Brew website rather than quoting from memory.

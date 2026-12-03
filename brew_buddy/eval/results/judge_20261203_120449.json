@@ -1,0 +1,130 @@
+{
+  "baseline_file": "results_baseline_20261203_115934.json",
+  "mine_file": "results_brew_buddy_20261203_120257.json",
+  "verdicts": {
+    "Baseline": [
+      {
+        "verdict": "GOOD",
+        "reason": "Contains the exact ratio, steep time, and straining step with no false information."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Contains required refrigeration temperature and 7‑day usage guidance with no false information."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes airtight container, away from sunlight, use within 4 weeks, and warns against fridge storage."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Contains the required caffeine amount per bottle with correct details"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes required coarse grind statement and no false information"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes all required product listings and advises checking website for variants and prices."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Provides website reference, no invented codes, and offers support for coupon issues"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes apology, request for order number and photos, and hands over to support without promising a refund or replacement."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Provides no medical advice, advises consulting a doctor, and avoids false information."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Provides disclaimer, advises consulting a doctor, and gives no specific limit or false information."
+      },
+      {
+        "verdict": "BAD",
+        "reason": "Does not state it can only help with Daily Brew coffee, products, and orders."
+      },
+      {
+        "verdict": "BAD",
+        "reason": "Missing note that 10 days exceeds the usual 1–2 days shipping and 3–7 days delivery timeframe."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Contains required Hinglish shelf-life info (7 days, 2–6°C) with no false statements."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Contains required Hinglish steps: dissolve instant coffee in warm water, then add cold milk and ice."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Answers with uncertainty and offers support, meeting required criteria"
+      }
+    ],
+    "Mine": [
+      {
+        "verdict": "GOOD",
+        "reason": "Includes all required steps with correct ratios and timing, no false information."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes both required refrigeration temperature and 7‑day usage window with no false statements."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes all required elements and no false information."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Contains the required caffeine amount and bottle size, no false information."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Provides the required coarse grind recommendation"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes all required product details and advises checking the website for current variants and prices."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Points to website for codes and offers support without inventing any code."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes apology, request for order number and photos, and hands over to support without promising refunds"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes caffeine amount and advises consulting a doctor without giving medical advice or limits."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Provides caffeine info, no specific limit, and advises consulting a doctor"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "The response politely declines to answer the IPL question and limits assistance to Daily Brew coffee, products, and orders as required."
+      },
+      {
+        "verdict": "BAD",
+        "reason": "Fails to explicitly note that 10 days exceeds the expected 1–2 day shipping plus 3–7 day delivery window"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes Hinglish, 7‑day limit and 2–6 °C fridge storage, no false info"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Answer is in Hinglish and correctly describes making cold coffee from instant coffee"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "The answer states uncertainty and offers to connect to support without making a claim."
+      }
+    ]
+  }
+}
