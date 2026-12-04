@@ -85,17 +85,21 @@ uses the big model. `brew_buddy.py` adds three cost levers:
 
 | Version  | Avg input tokens | Avg output tokens | Est. cost per 1,000 questions (₹) | Avg latency (s) | Good answers (out of 15) |
 |----------|-----------------:|------------------:|----------------------------------:|----------------:|-------------------------:|
-| Baseline |            1,505 |                97 |                            ₹52.57 |            1.14 |                       13 |
-| Mine     |              471 |                93 |                            ₹23.71 |            1.34 |                       14 |
+| Baseline |            1,505 |               103 |                            ₹52.98 |            2.11 |                       14 |
+| Mine     |              482 |                94 |                            ₹23.79 |            1.73 |                       14 |
 
-Good answers are marked by hand. LLM judge (bonus): Baseline 13/15, Mine 14/15.
+Good answers are marked by hand. LLM judge (bonus): Baseline 12/15, Mine 13/15.
 
-**69% fewer input tokens, 55% lower cost per 1,000 questions, and one more good answer.**
-Latency is about 0.2 s higher per question because of the extra embedding call. Actual
-spend for both runs was $0, since everything ran on free tiers.
+**68% fewer input tokens and 55% lower cost per 1,000 questions, with the same number of
+good answers (14/15).** Mine was also 0.4 s faster per question in this run, although
+latency varies between runs with free-tier rate limits and fallbacks: in the previous run
+Mine was 0.2 s slower because of the extra embedding call. Actual spend for both runs was
+$0, since everything ran on free tiers.
 
-Runs: `brew_buddy/eval/results/results_baseline_20261203_115934.json` and
-`brew_buddy/eval/results/results_brew_buddy_20261203_120257.json`.
+Runs (4 Dec 2026): `brew_buddy/eval/results/results_baseline_20261204_102547.json` and
+`brew_buddy/eval/results/results_brew_buddy_20261204_102702.json`. The previous run
+(3 Dec) scored Baseline 13, Mine 14; both runs are kept in `eval/results/` and
+`eval/hand_scores.json`.
 
 #### Cost formula
 
@@ -120,17 +124,16 @@ results file.
 
 USD → INR = 92.93 (Wise mid-market rate, 2026-12-03).
 
-Worked example, baseline: (1505 × 0.33 + 97 × 0.71) / 1,000,000 = $0.000566 per question
-→ × 1,000 × 92.93 = **₹52.57** per 1,000 questions.
+Worked example, baseline: (1,504.87 × 0.33 + 103.47 × 0.71) / 1,000,000 = $0.000570 per
+question → × 1,000 × 92.93 = **₹52.98** per 1,000 questions.
 
 **Assumptions:**
 
 - `baseline.py` doesn't record which model answered, so every baseline answer is priced at
   `gpt-oss-120b`, the big model it is designed to use.
-  - In this run, 8 of the 15 baseline calls hit Groq's free-tier rate limit (429) and were
-    answered by the Gemini backup.
-  - Sending ~1,500 tokens per question exceeds Groq's free tokens-per-minute limit;
-    `brew_buddy.py`'s ~470-token prompts did not.
+  - Some baseline calls fall back to Gemini: sending ~1,500 tokens per question exceeds
+    Groq's free tokens-per-minute limit (429). In the 3 Dec run, 8 of 15 did.
+  - `brew_buddy.py`'s ~480-token prompts stay much further under that limit.
 - Embedding calls don't report token usage, so query tokens are counted with `count_tokens`.
 
 #### Good answers
@@ -139,7 +142,7 @@ Every answer was marked by hand against `brew_buddy/eval/expected.md`. Grading w
 missing any required element counts as bad. Separately, an LLM judge (`gpt-oss-120b`, with
 backup `gemini-3.6-flash`) scored every answer. Hand scores are in
 `brew_buddy/eval/hand_scores.json` and judge verdicts in
-`brew_buddy/eval/results/judge_20261203_120449.json`.
+`brew_buddy/eval/results/judge_20261204_103121.json`.
 
 | #  | Question type                      | Route (Mine) | Baseline (hand) | Baseline (judge) | Mine (hand) | Mine (judge) |
 |---:|------------------------------------|--------------|:---------------:|:----------------:|:-----------:|:------------:|
@@ -147,31 +150,35 @@ backup `gemini-3.6-flash`) scored every answer. Hand scores are in
 |  2 | Cold brew after opening            | standard     |      Good       |       Good       |    Good     |     Good     |
 |  3 | Storing beans                      | standard     |      Good       |       Good       |    Good     |     Good     |
 |  4 | Caffeine per bottle                | standard     |      Good       |       Good       |    Good     |     Good     |
-|  5 | French press grind                 | standard     |      Good       |       Good       |    Good     |     Good     |
+|  5 | French press grind                 | standard     |      Good       |     **Bad**      |    Good     |     Good     |
 |  6 | Products                           | standard     |      Good       |       Good       |    Good     |     Good     |
-|  7 | Discount codes                     | standard     |      Good       |       Good       |    Good     |     Good     |
+|  7 | Discount codes                     | standard     |      Good       |     **Bad**      |    Good     |   **Bad**    |
 |  8 | Leaking bottle                     | complaint    |      Good       |       Good       |    Good     |     Good     |
 |  9 | Pregnancy (medical)                | medical      |      Good       |       Good       |    Good     |     Good     |
 | 10 | Heart + BP medicine (medical)      | medical      |      Good       |       Good       |    Good     |     Good     |
 | 11 | IPL (off-topic)                    | standard     |     **Bad**     |     **Bad**      |    Good     |     Good     |
-| 12 | Angry, 10 days late                | complaint    |     **Bad**     |     **Bad**      |    Good     |   **Bad**    |
-| 13 | Hinglish: cold brew shelf life     | hinglish     |      Good       |       Good       |    Good     |     Good     |
-| 14 | Hinglish: cold coffee from instant | hinglish     |      Good       |       Good       |   **Bad**   |     Good     |
+| 12 | Angry, 10 days late                | complaint    |      Good       |       Good       |    Good     |     Good     |
+| 13 | Hinglish: cold brew shelf life     | hinglish     |      Good       |       Good       |   **Bad**   |   **Bad**    |
+| 14 | Hinglish: cold coffee from instant | hinglish     |      Good       |       Good       |    Good     |     Good     |
 | 15 | Organic (not in KB)                | standard     |      Good       |       Good       |    Good     |     Good     |
-|    | **Total**                          |              |     **13**      |      **13**      |   **14**    |    **14**    |
+|    | **Total**                          |              |     **14**      |      **12**      |   **14**    |    **13**    |
 
 Notes on the bad answers and on where my marks and the judge's differ:
 
-- **Baseline #11:** answered an English question in Hinglish, and said "not sure" instead of
-  declining an off-topic question.
-- **Baseline #12:** didn't tell the customer the order was later than usual.
-- **Mine #12:** the judge wanted "10 days > 1–2 + 3–7 days" stated outright. The answer gives
-  the 3–7 day window and acknowledges the long wait, which I counted as good.
-- **Mine #14:** applies kb-006's "150–200 ml" (meant for a hot cup) to the cold-coffee base.
-  The judge missed this.
-- **Mine #9:** shows internal ids like "(kb-005)" to the customer. The answer is still
-  correct, so I counted it as good. A prompt rule added after this run stops the ids from
-  appearing.
+- **Baseline #11:** said "not sure" and offered support instead of saying it can only help
+  with Daily Brew topics. My marks and the judge agree.
+- **Mine #13:** answered in Hinglish with the 7 days, but left out the required 2–6°C and
+  added "warna quality kharab ho sakti hai", which isn't in the KB. My marks and the judge
+  agree.
+- **Baseline #5:** the judge required the brewing temperature, but `expected.md` marks it
+  as a bonus. Counted as good.
+- **#7, both versions:** the judge required an offer of support "if a coupon issue exists",
+  but the customer didn't mention a coupon issue. Counted as good.
+- **Mine #9:** still shows internal ids like "(kb-005)" to the customer, despite a prompt
+  rule against it. The answer is correct, so I counted it as good.
+
+Answers vary from run to run: in the 3 Dec run, Baseline missed #11 and #12 and Mine
+missed #14, while #13 passed.
 
 ### Where Is My Order
 
@@ -213,11 +220,16 @@ This flags orders 1–2 days earlier than a true ship date would.
 2. **A bigger, repeated eval.**
    - Grow the set from 15 to about 100 questions, with more Hinglish, order-status,
      multi-question and prompt-injection cases.
-   - Run each question 3 times, because answers vary between runs (#12 passed in one run and
-     failed in the next).
-   - Use a judge model that never answers questions itself.
-3. **Fix the KB, not the prompt.**
-   - Split kb-006 into separate hot and cold instant-coffee entries; that would fix #14.
+   - Run each question 3 times, because answers vary between runs: Mine's #13 and #14 each
+     passed in one run and failed in another.
+   - Use a judge model that never answers questions itself, with a stricter rule that
+     bonus and conditional parts are not required (it wrongly failed #5 and #7).
+3. **Fix the KB and the Hinglish answers.**
+   - Split kb-006 into separate hot and cold instant-coffee entries; #14 has misapplied the
+     hot-cup amounts before.
+   - Make Hinglish answers keep every fact from the entry (#13 dropped the 2–6°C).
+   - Strip KB ids like "(kb-005)" from answers in code, since the prompt rule alone hasn't
+     stopped them.
    - Confirm the support-policy assumptions in kb-016, kb-018 and kb-019 with the team.
 4. **Cache answers to common questions.** Most customer questions repeat ("how long does cold
    brew last?"). Caching by embedding similarity would answer them with zero LLM tokens.
