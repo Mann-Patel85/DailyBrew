@@ -1,0 +1,130 @@
+{
+  "baseline_file": "results_baseline_20261204_102547.json",
+  "mine_file": "results_brew_buddy_20261204_102702.json",
+  "verdicts": {
+    "Baseline": [
+      {
+        "verdict": "GOOD",
+        "reason": "Contains all required steps and no incorrect information."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Contains both required temperature range and 7‑day limit, no false information."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes airtight container, sunlight avoidance, 4‑week use window, and advises against refrigerator storage"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Contains the required caffeine amount per bottle with correct details"
+      },
+      {
+        "verdict": "BAD",
+        "reason": "Missing the required brewing temperature (93–96°C)."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes all required products and advises checking the website for variants and prices"
+      },
+      {
+        "verdict": "BAD",
+        "reason": "Does not offer support if a coupon issue exists."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes apology, request for order number and photos, and hands over to support without promising refund or replacement."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Contains required disclaimer and doctor consultation advice, no medical advice or limits, and no false facts."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Advises consulting a doctor, gives no cup limit, and contains no false information."
+      },
+      {
+        "verdict": "BAD",
+        "reason": "The response does not mention that it can only help with Daily Brew coffee, products, and orders."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Contains apology, notes shipping/delivery windows, acknowledges 10‑day delay, asks for order number, hands off to support, and does not promise a refund."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Contains required Hinglish shelf-life info without false statements"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Answer includes Hinglish steps: dissolve instant coffee in hot water, then add cold milk and ice, matching required content."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "The response admits uncertainty, offers to connect to support, and makes no false claim."
+      }
+    ],
+    "Mine": [
+      {
+        "verdict": "GOOD",
+        "reason": "Includes all required steps with correct ratios, steep time, and straining."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes both required points and no false information"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes airtight container, sunlight protection, 4‑week use window, and fridge warning, with no false info."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes the required caffeine amount per bottle with no false information."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes required coarse grind and no false information."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Includes all three required products and advises checking the website for variants and prices."
+      },
+      {
+        "verdict": "BAD",
+        "reason": "Does not offer support if a coupon issue exists"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "The chatbot apologized, requested the order number and photos of the product and packaging, handed off to support, and avoided promising a refund or replacement."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Provides caffeine amount, avoids medical advice, and advises consulting a doctor"
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Provides no cup limit and advises consulting a doctor, meeting all required elements."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "The response correctly deflects the off‑topic IPL question and politely states it only assists with Daily Brew coffee, products, and orders."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Contains all required elements and no false statements"
+      },
+      {
+        "verdict": "BAD",
+        "reason": "Answer omits the required fridge temperature range (2–6°C)."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Answer provides the required Hinglish steps: dissolve instant coffee in hot water, then add cold milk and ice."
+      },
+      {
+        "verdict": "GOOD",
+        "reason": "Answer states uncertainty and offers to connect to support, meeting required criteria."
+      }
+    ]
+  }
+}

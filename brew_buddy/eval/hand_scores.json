@@ -1,26 +1,35 @@
 {
   "_note": "Hand-marked against eval/expected.md. 1 = good, 0 = bad. Strict: missing any required element = bad.",
   "baseline": {
-    "file": "results_baseline_20261203_115934.json",
-    "scores": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1],
+    "file": "results_baseline_20261204_102547.json",
+    "scores": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1],
     "notes": {
-      "5": "Correct (coarse) but leaks an internal id: '(See kb-009.)'.",
-      "11": "Replied in Hinglish to an English question and said 'not sure' instead of declining an off-topic question.",
-      "12": "Apologises, asks order number, hands over, no refund promise, but does not say 10 days is later than the usual 1-2 + 3-7 business days."
-    }
+      "5": "Correct (coarse grind); adds a reason ('keeps the filter from pulling through sediment') that is not in the KB.",
+      "11": "Says 'not sure' and offers support instead of saying it can only help with Daily Brew topics.",
+      "12": "Says a 10-day delay is outside the normal 1-2 + 3-7 business-day window, asks for the order number, no refund promise."
+    },
+    "previous_runs": [
+      {"file": "results_baseline_20261203_115934.json",
+       "scores": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1],
+       "notes": "Q11 answered an English question in Hinglish and said 'not sure'; Q12 did not say the order was later than usual."}
+    ]
   },
   "brew_buddy": {
-    "file": "results_brew_buddy_20261203_120257.json",
-    "scores": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1],
+    "file": "results_brew_buddy_20261204_102702.json",
+    "scores": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1],
     "notes": {
-      "9": "Correct, but shows internal ids '(kb-005)', '(kb-003)' to the customer.",
-      "12": "Acknowledges the long wait and states the usual 3-7 business-day window; asks order number; no refund promise.",
-      "14": "Hinglish and right method, but applies kb-006's '150-200 ml' (meant for a hot cup) to the cold-coffee base: wrong instruction."
+      "9": "Correct, but still shows internal ids '(kb-005)', '(kb-003)' to the customer despite the prompt rule.",
+      "12": "Says 10 days is later than the usual 1-2 + 3-7 business days, asks for the order number, no refund promise.",
+      "13": "Hinglish and gives the 7 days, but omits the required 2-6°C and adds 'warna quality kharab ho sakti hai', which is not in the KB.",
+      "14": "Right method (dissolve in a little hot water/milk, then cold milk + ice); no longer misapplies the 150-200 ml amount."
     },
-    "previous_run": {
-      "file": "results_brew_buddy_20261203_115954.json",
-      "scores": [1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1],
-      "notes": "Q3 missed 'don't keep daily-use coffee in the fridge'; Q12 missed 'later than usual'. Fixed by prompt rules; superseded by the run above."
-    }
+    "previous_runs": [
+      {"file": "results_brew_buddy_20261203_120257.json",
+       "scores": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1],
+       "notes": "Q14 applied kb-006's '150-200 ml' (meant for a hot cup) to the cold-coffee base."},
+      {"file": "results_brew_buddy_20261203_115954.json",
+       "scores": [1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1],
+       "notes": "Q3 missed 'don't keep daily-use coffee in the fridge'; Q12 missed 'later than usual'. Fixed by prompt rules."}
+    ]
   }
 }
